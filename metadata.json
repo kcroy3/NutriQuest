@@ -1,0 +1,8 @@
+{
+  "name": "NutriQuest",
+  "description": "A gamified meal planning app that helps students manage their meal plans, scan food items, and earn points for healthy habits.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
